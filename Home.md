@@ -1,4 +1,4 @@
 # Agile Zomboid WIKI 🧟‍♂️🧟‍♀️
-## 🏠🦮 Safehouse Guides 
+## 🏠 Safehouse Guides 
 ### 🌹🪓 Rosewood 
-#### 👨‍🚒🚒 [[Fire Department]]
+#### 👨‍🚒🚒 [[Fire-Department-Guide]]
